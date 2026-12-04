@@ -1354,6 +1354,36 @@
 [![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-ship-shape-jobs/clones_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-ship-shape-jobs)
 ```
 
+## 📚 [Smartlink-New](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-Smartlink-New)
+
+### 📷 Badges without link of [Smartlink-New](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-Smartlink-New)
+
+![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views.svg)
+![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views_per_week.svg)
+![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones.svg)
+![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones_per_week.svg)
+
+```markdown
+![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views.svg)
+![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views_per_week.svg)
+![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones.svg)
+![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones_per_week.svg)
+```
+
+### 🔗 Badges with link of [Smartlink-New](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-Smartlink-New)
+
+[![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+[![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+[![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+[![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+
+```markdown
+[![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+[![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/views_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+[![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+[![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-Smartlink-New/clones_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-Smartlink-New)
+```
+
 ## 📚 [sticker-splitter](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-sticker-splitter)
 
 ### 📷 Badges without link of [sticker-splitter](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-sticker-splitter)
@@ -1472,6 +1502,36 @@
 [![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-testing-netlify-comment-JAMstack/views_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-testing-netlify-comment-JAMstack)
 [![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-testing-netlify-comment-JAMstack/clones.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-testing-netlify-comment-JAMstack)
 [![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-testing-netlify-comment-JAMstack/clones_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-testing-netlify-comment-JAMstack)
+```
+
+## 📚 [traduitout](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-traduitout)
+
+### 📷 Badges without link of [traduitout](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-traduitout)
+
+![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views.svg)
+![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views_per_week.svg)
+![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones.svg)
+![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones_per_week.svg)
+
+```markdown
+![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views.svg)
+![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views_per_week.svg)
+![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones.svg)
+![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones_per_week.svg)
+```
+
+### 🔗 Badges with link of [traduitout](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-traduitout)
+
+[![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
+[![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
+[![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
+[![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
+
+```markdown
+[![views](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
+[![views per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/views_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
+[![clones](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
+[![clones per week](https://raw.githubusercontent.com/Ali-Cheikh/Ali-Cheikh/traffic/traffic-traduitout/clones_per_week.svg)](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic#-traduitout)
 ```
 
 ## 📚 [verihope](https://github.com/Ali-Cheikh/Ali-Cheikh/tree/traffic/traffic-verihope)
