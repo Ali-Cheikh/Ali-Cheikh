@@ -2,12 +2,18 @@
   {
     "path": "/Ali-Cheikh/traduitout",
     "title": "Overview",
-    "count": 2,
-    "uniques": 1
+    "count": 3,
+    "uniques": 2
   },
   {
     "path": "/Ali-Cheikh/traduitout/tree/main",
     "title": "/tree/main",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Ali-Cheikh/traduitout/tree/main/scripts",
+    "title": "/tree/main/scripts",
     "count": 1,
     "uniques": 1
   },
