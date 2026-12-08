@@ -2,6 +2,12 @@
   {
     "path": "/Ali-Cheikh/minecraft-server-whitelist",
     "title": "Overview",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Ali-Cheikh/minecraft-server-whitelist/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   }

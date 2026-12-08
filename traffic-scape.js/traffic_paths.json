@@ -2,6 +2,12 @@
   {
     "path": "/Ali-Cheikh/scape.js",
     "title": "Overview",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Ali-Cheikh/scape.js/actions",
+    "title": "/actions",
     "count": 1,
     "uniques": 1
   }
