@@ -2,6 +2,12 @@
   {
     "path": "/Ali-Cheikh/ship-shape-jobs",
     "title": "Overview",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Ali-Cheikh/ship-shape-jobs/blob/main/package.json",
+    "title": "/blob/main/package.json",
     "count": 1,
     "uniques": 1
   }
