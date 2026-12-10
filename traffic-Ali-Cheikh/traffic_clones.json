@@ -483,14 +483,14 @@
       "uniques": 8
     },
     {
-      "timestamp": "2026-11-25T00:00:00Z",
-      "count": 12,
-      "uniques": 10
-    },
-    {
       "timestamp": "2026-11-26T00:00:00Z",
       "count": 27,
       "uniques": 20
+    },
+    {
+      "timestamp": "2026-11-25T00:00:00Z",
+      "count": 12,
+      "uniques": 10
     },
     {
       "timestamp": "2026-11-27T00:00:00Z",
