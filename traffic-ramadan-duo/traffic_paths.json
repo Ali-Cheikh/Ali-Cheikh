@@ -18,8 +18,20 @@
     "uniques": 1
   },
   {
+    "path": "/Ali-Cheikh/ramadan-duo/commit/02cc373c922035084ff57bb0f7ffa299952fc253",
+    "title": "/commit/02cc373c922035084ff57bb0f7ffa299952fc253",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/Ali-Cheikh/ramadan-duo/issues",
     "title": "/issues",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/ramadan-duo/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   }
