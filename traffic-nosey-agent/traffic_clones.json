@@ -513,14 +513,14 @@
       "uniques": 4
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 22,
-      "uniques": 16
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 10,
       "uniques": 8
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 22,
+      "uniques": 16
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",
