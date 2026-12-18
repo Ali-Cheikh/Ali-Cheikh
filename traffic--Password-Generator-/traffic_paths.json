@@ -1,19 +1,25 @@
 [
   {
+    "path": "/Ali-Cheikh/-Password-Generator-/activity",
+    "title": "/activity",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/Ali-Cheikh/-Password-Generator-",
     "title": "Overview",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Ali-Cheikh/-Password-Generator-/activity",
-    "title": "/activity",
+    "path": "/Ali-Cheikh/-Password-Generator-/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/Ali-Cheikh/-Password-Generator-/pulls",
-    "title": "/pulls",
+    "path": "/Ali-Cheikh/-Password-Generator-/wiki",
+    "title": "/wiki",
     "count": 1,
     "uniques": 1
   }
