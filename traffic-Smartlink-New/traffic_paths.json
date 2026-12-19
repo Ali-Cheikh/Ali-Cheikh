@@ -2,14 +2,14 @@
   {
     "path": "/Ali-Cheikh/Smartlink-New",
     "title": "Overview",
-    "count": 4,
-    "uniques": 2
+    "count": 2,
+    "uniques": 1
   },
   {
     "path": "/Ali-Cheikh/Smartlink-New/blob/main/scripts/google_apps_script.gs",
     "title": "/blob/main/scripts/google_apps_script.gs",
-    "count": 2,
-    "uniques": 2
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/Ali-Cheikh/Smartlink-New/commit/3f780b9890ea980ba46122d57fee9777b845ef7e",
@@ -32,30 +32,6 @@
   {
     "path": "/Ali-Cheikh/Smartlink-New/tree/main",
     "title": "/tree/main",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Ali-Cheikh/Smartlink-New/tree/main/api",
-    "title": "/tree/main/api",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Ali-Cheikh/Smartlink-New/tree/main/scripts",
-    "title": "/tree/main/scripts",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Ali-Cheikh/Smartlink-New/tree/main/server",
-    "title": "/tree/main/server",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Ali-Cheikh/Smartlink-New/tree/main/src",
-    "title": "/tree/main/src",
     "count": 1,
     "uniques": 1
   }
