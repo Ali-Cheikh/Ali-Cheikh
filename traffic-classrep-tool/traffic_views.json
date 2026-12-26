@@ -303,11 +303,6 @@
       "uniques": 0
     },
     {
-      "timestamp": "2026-12-11T00:00:00Z",
-      "count": 0,
-      "uniques": 0
-    },
-    {
       "timestamp": "2026-12-09T00:00:00Z",
       "count": 0,
       "uniques": 0
@@ -319,6 +314,11 @@
     },
     {
       "timestamp": "2026-12-12T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-11T00:00:00Z",
       "count": 0,
       "uniques": 0
     },
@@ -369,6 +369,16 @@
     },
     {
       "timestamp": "2026-12-22T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-23T00:00:00Z",
+      "count": 0,
+      "uniques": 0
+    },
+    {
+      "timestamp": "2026-12-24T00:00:00Z",
       "count": 0,
       "uniques": 0
     }

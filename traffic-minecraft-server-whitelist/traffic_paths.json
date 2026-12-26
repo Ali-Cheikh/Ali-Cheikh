@@ -2,12 +2,18 @@
   {
     "path": "/Ali-Cheikh/minecraft-server-whitelist",
     "title": "Overview",
-    "count": 2,
-    "uniques": 2
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/Ali-Cheikh/minecraft-server-whitelist/blob/main/src/payto.pdf",
     "title": "/blob/main/src/payto.pdf",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/minecraft-server-whitelist/pulls",
+    "title": "/pulls",
     "count": 1,
     "uniques": 1
   }

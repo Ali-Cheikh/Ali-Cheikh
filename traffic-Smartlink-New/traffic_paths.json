@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/tree/main/src/i18n",
+    "title": "/tree/main/src/i18n",
+    "count": 4,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/blob/main/src/i18n/locales/en.ts",
+    "title": "/blob/main/src/i18n/locales/en.ts",
+    "count": 3,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/tree/main/src",
+    "title": "/tree/main/src",
+    "count": 2,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/tree/main/src/i18n/locales",
+    "title": "/tree/main/src/i18n/locales",
+    "count": 2,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/actions",
+    "title": "/actions",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/blame/main/src/i18n/locales/en.ts",
+    "title": "/blame/main/src/i18n/locales/en.ts",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/blob/main/src/i18n/index.ts",
+    "title": "/blob/main/src/i18n/index.ts",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/blob/main/src/i18n/languages.ts",
+    "title": "/blob/main/src/i18n/languages.ts",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/Ali-Cheikh/Smartlink-New/blob/main/src/i18n/locales/ar.ts",
+    "title": "/blob/main/src/i18n/locales/ar.ts",
+    "count": 1,
+    "uniques": 1
+  }
+]
