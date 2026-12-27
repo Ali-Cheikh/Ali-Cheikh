@@ -12,14 +12,14 @@
     "uniques": 2
   },
   {
-    "path": "/Ali-Cheikh/-Password-Generator-/blob/main/index.html",
-    "title": "/blob/main/index.html",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Ali-Cheikh/-Password-Generator-/tree/main/.github/workflows",
     "title": "/tree/main/.github/workflows",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Ali-Cheikh/-Password-Generator-/blob/main/index.html",
+    "title": "/blob/main/index.html",
     "count": 1,
     "uniques": 1
   },

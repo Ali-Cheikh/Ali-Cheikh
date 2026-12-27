@@ -1,19 +1,7 @@
 [
   {
-    "path": "/Ali-Cheikh/ramadan-duo",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/Ali-Cheikh/ramadan-duo/actions",
     "title": "/actions",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Ali-Cheikh/ramadan-duo/blob/main/postcss.config.js",
-    "title": "/blob/main/postcss.config.js",
     "count": 1,
     "uniques": 1
   },
