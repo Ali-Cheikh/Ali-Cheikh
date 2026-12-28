@@ -1,5 +1,11 @@
 [
   {
+    "path": "/Ali-Cheikh/-Password-Generator-/tree/main/.github/workflows",
+    "title": "/tree/main/.github/workflows",
+    "count": 3,
+    "uniques": 3
+  },
+  {
     "path": "/Ali-Cheikh/-Password-Generator-/activity",
     "title": "/activity",
     "count": 2,
@@ -8,12 +14,6 @@
   {
     "path": "/Ali-Cheikh/-Password-Generator-/pulls",
     "title": "/pulls",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/Ali-Cheikh/-Password-Generator-/tree/main/.github/workflows",
-    "title": "/tree/main/.github/workflows",
     "count": 2,
     "uniques": 2
   },
